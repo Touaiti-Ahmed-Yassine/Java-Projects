@@ -1,0 +1,20 @@
+class Exercice9 {
+    public static void main(String[] args) {
+        int x = Integer.parseInt(args[0]);
+        int n = Integer.parseInt(args[1]);
+
+        long resultat = 1;
+
+        // Cas particulier : x^0 = 1 même si x = 0
+        if(n == 0) {
+            System.out.println(x + "^" + n + " = 1");
+            return;
+        }
+
+        for(int i = 0; i < n; i++) {
+            resultat *= x;
+        }
+
+        System.out.println(x + "^" + n + " = " + resultat);
+    }
+}
